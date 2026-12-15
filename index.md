@@ -4,7 +4,7 @@ title: Sirius Marble Fight - Privacy Policy
 
 # Sirius Marble Fight: Privacy Policy
 
-**Effective:** 24 October 2026
+**Effective:** 15 December 2026
 **Developer:** Baglunch Games (Sam Robison)
 **Contact:** baglunchgames@gmail.com
 
@@ -18,13 +18,19 @@ Sirius Marble Fight is a mixed-reality marble brawler for Meta Quest. This polic
 - Your **age group**, where Meta provides it, to apply age rules.
 - A **device identifier** that Meta provides, used only so we can enforce a ban on a device.
 
+**Voice chat:**
+- In an online match the players can talk to each other. While you are in one, your **microphone audio** is sent live to the other players in that match, through **Vivox**, a voice service from Unity. We do not record or store it. The game asks for microphone permission when you first join an online match, and you can refuse it or turn it off in your headset's settings. In a match, **Y** mutes your own microphone, and the match menu lets you mute, block or report the other player.
+
+**Unity sign-in:**
+- When the game starts with a network connection it signs in to **Unity Gaming Services** with an anonymous account ID. Your **SPACEBUCKS**, skins, marbles and match results are saved against that ID, so they can't be changed by editing the headset's files. If you make a purchase, your Meta user ID and Meta's proof of purchase are sent there to check it.
+
 **From playing:**
 - Your **match results** (wins and losses) and your **marble collection**, linked to your Meta user ID.
 - **Reports** you make about other players, and reports made about you: who reported whom, when, the reason given, and a short record of the match.
 - **Purchases:** if you buy marble packs, Meta processes the payment. We receive confirmation that a purchase happened and which pack it was. We never see your card or payment details.
 - Your **network address** (IP address) reaches our server because that is how an internet connection works. We use it to deliver your fight to your opponent and do not keep it after the connection ends.
 
-**What we do not collect:** we do not collect camera images or passthrough video, microphone audio or voice (the game has no voice chat), your location, your contacts or friends list, or any advertising data. We run no ads and no analytics or crash-reporting services.
+**What we do not collect:** we do not collect camera images or passthrough video, voice recordings, your location, your contacts or friends list, or any advertising data. We run no ads and no analytics or crash-reporting services.
 
 **Movement during a fight:** your headset's hand and controller tracking runs on your device to move your fighter. In an online fight, your fighter's movement and punches are sent to your opponent through our server in real time. They are not stored.
 
@@ -41,6 +47,7 @@ We do not sell your information and we do not use it for advertising.
 
 - **Other players** see your display name when you are matched with them.
 - **Meta** provides the account details above and processes purchases.
+- **Unity** runs the voice chat and stores the saved progress described above. Its handling of information is described in [Unity's privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 - **Our hosting provider.** Our online server runs on Oracle Cloud Infrastructure, in its US East (Virginia, United States) region. Oracle stores the data for us and does not use it for its own purposes.
 - **Authorities,** only as described below.
 
@@ -57,7 +64,7 @@ We do not share your information with anyone else.
 
 - **Ask for a copy or deletion:** email baglunchgames@gmail.com from the account email or tell us your Meta display name, and we will find your records by your Meta user ID.
 - **Block and report:** you can block or report another player in the game and through Meta's own tools.
-- **Playing offline:** you can play without the online features, and nothing is sent to our server.
+- **Playing offline:** you can play without online matches. Nothing is sent to our match server and the microphone is not used. Saved progress still syncs with Unity when you have a network connection.
 
 ## Requests from authorities
 
